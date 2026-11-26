@@ -1,0 +1,10 @@
+{
+  "name": "visua-music-visualizer",
+  "version": "1.0.0",
+  "description": "Studio-grade browser music visualizer with synchronized video and audio export",
+  "main": "server.js",
+  "scripts": {
+    "start": "node server.js",
+    "dev": "node server.js"
+  }
+}
